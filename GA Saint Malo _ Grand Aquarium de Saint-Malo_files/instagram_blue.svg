@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <g id="Gruppe_481" data-name="Gruppe 481" transform="translate(-1259 -4456)">
+    <circle id="Ellipse_65" data-name="Ellipse 65" cx="25" cy="25" r="25" transform="translate(1259 4456)" fill="#4e7bfc"/>
+    <g id="Gruppe_483" data-name="Gruppe 483" transform="translate(1272 4469)">
+      <g id="Gruppe_482" data-name="Gruppe 482">
+        <path id="Pfad_532" data-name="Pfad 532" d="M18.5,0H5.5A5.51,5.51,0,0,0,0,5.5v13A5.51,5.51,0,0,0,5.5,24h13A5.51,5.51,0,0,0,24,18.5V5.5A5.51,5.51,0,0,0,18.5,0ZM20,16a4,4,0,0,1-4,4H8a4,4,0,0,1-4-4V8A4,4,0,0,1,8,4h8a4,4,0,0,1,4,4Z" fill="#fff"/>
+        <circle id="Ellipse_66" data-name="Ellipse 66" cx="4" cy="4" r="4" transform="translate(8 8)" fill="#fff"/>
+        <circle id="Ellipse_67" data-name="Ellipse 67" cx="1" cy="1" r="1" transform="translate(16 6)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>
